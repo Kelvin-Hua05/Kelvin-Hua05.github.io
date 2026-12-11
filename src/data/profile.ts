@@ -9,12 +9,12 @@ const real = {
   nameEn: 'Yu-Hua, Wu',
   nameZh: '吳昱樺',
   headline: {
-    en: 'Graduate Student | EDA (Thermal, Warpage & PINN) · Circuit Design · Design of Experiments',
-    'zh-tw': '碩士研究生｜EDA（熱、翹曲與 PINN）・電路設計・實驗設計',
+    en: 'Graduate Student | EDA · Circuit Design · Design of Experiments',
+    'zh-tw': '碩士研究生｜EDA・電路設計・實驗設計',
   } as L10n,
   shortBio: {
-    en: "Master's student at the Institute of Communications Engineering, National Yang Ming Chiao Tung University. Research directions: EDA (thermal, warpage and PINN), circuit design and design of experiments.",
-    'zh-tw': '國立陽明交通大學電信工程研究所碩士班研究生，目前研究方向為 EDA（熱、翹曲與 PINN）、電路設計與實驗設計。',
+    en: "Master's student at the Institute of Communications Engineering, National Yang Ming Chiao Tung University. Research directions: EDA, circuit design and design of experiments.",
+    'zh-tw': '國立陽明交通大學電信工程研究所碩士班研究生，目前研究方向為 EDA、電路設計與實驗設計。',
   } as L10n,
   longBio: {} as L10n,
   /** Path relative to /public, e.g. 'images/profile.webp'. Leave '' to hide the photo. */
@@ -22,7 +22,7 @@ const real = {
   location: {} as L10n,
   /** Research interests: add / remove items freely. */
   interests: [
-    { en: 'EDA (Thermal, Warpage & PINN)', 'zh-tw': 'EDA（熱、翹曲與 PINN）' },
+    { en: 'EDA', 'zh-tw': 'EDA' },
     { en: 'Circuit Design', 'zh-tw': '電路設計' },
     { en: 'Design of Experiments', 'zh-tw': '實驗設計' },
   ] as L10n[],

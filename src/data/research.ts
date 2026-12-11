@@ -9,19 +9,19 @@ export interface ResearchDirection { id: string; title: L10n; summary: L10n; tag
 
 export const research: ResearchDirection[] = [
   {
-    id: 'tcad',
-    title: { en: 'TCAD Simulation', 'zh-tw': 'TCAD 模擬' },
+    id: 'eda',
+    title: { en: 'EDA: Thermal, Warpage & PINN', 'zh-tw': 'EDA：熱、翹曲與 PINN' },
     summary: {
-      en: 'TCAD (Technology Computer-Aided Design) uses numerical simulation to study semiconductor process steps and the electrical behaviour of devices.',
-      'zh-tw': 'TCAD（Technology Computer-Aided Design）以數值模擬研究半導體製程步驟與元件的電性行為。',
+      en: 'EDA (Electronic Design Automation) tools support the design and analysis of electronic circuits and systems. This direction covers thermal and warpage analysis, and physics-informed neural networks (PINN).',
+      'zh-tw': 'EDA（電子設計自動化）工具用於電子電路與系統的設計與分析，此方向包含熱與翹曲分析，以及物理資訊神經網路（PINN）。',
     },
-    tags: ['Device simulation', 'Process simulation', 'Semiconductor physics'],
+    tags: ['EDA', 'Thermal analysis', 'Warpage', 'PINN'],
     steps: [
-      { name: { en: 'Structure', 'zh-tw': '結構定義' }, desc: { en: 'Define device geometry, materials and doping profiles.', 'zh-tw': '定義元件幾何、材料與摻雜分布。' } },
-      { name: { en: 'Physics models', 'zh-tw': '物理模型' }, desc: { en: 'Select transport, mobility and recombination models suited to the question.', 'zh-tw': '依研究問題選擇傳輸、遷移率與復合等物理模型。' } },
-      { name: { en: 'Mesh', 'zh-tw': '網格' }, desc: { en: 'Refine the mesh where fields and carrier gradients change quickly.', 'zh-tw': '在電場與載子梯度變化劇烈處加密網格。' } },
-      { name: { en: 'Simulate', 'zh-tw': '模擬' }, desc: { en: 'Run DC, transient or small-signal analyses and check convergence.', 'zh-tw': '執行直流、暫態或小訊號分析，並檢查收斂性。' } },
-      { name: { en: 'Analyse', 'zh-tw': '分析' }, desc: { en: 'Extract characteristics and compare against measurements or references.', 'zh-tw': '萃取特性並與量測或文獻比較。' } },
+      { name: { en: 'Model', 'zh-tw': '建立模型' }, desc: { en: 'Define the geometry, materials, power and boundary conditions.', 'zh-tw': '定義幾何、材料、功耗與邊界條件。' } },
+      { name: { en: 'Thermal', 'zh-tw': '熱分析' }, desc: { en: 'Compute the temperature distribution and locate hotspots.', 'zh-tw': '計算溫度分布並找出熱點。' } },
+      { name: { en: 'Warpage', 'zh-tw': '翹曲' }, desc: { en: 'Evaluate the deformation caused by temperature changes and material differences.', 'zh-tw': '評估溫度變化與材料差異造成的變形。' } },
+      { name: { en: 'PINN', 'zh-tw': 'PINN' }, desc: { en: 'Train a neural network with the governing physical equations as constraints.', 'zh-tw': '以物理控制方程式作為限制來訓練神經網路。' } },
+      { name: { en: 'Compare', 'zh-tw': '比較' }, desc: { en: 'Compare the results against a reference and refine the model.', 'zh-tw': '將結果與參考值比較並修正模型。' } },
     ],
   },
   {

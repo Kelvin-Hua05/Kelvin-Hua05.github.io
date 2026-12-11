@@ -7,8 +7,8 @@ import { withBase } from '../lib/url';
 export const site = {
   title: { en: 'Portfolio & Academic CV', 'zh-tw': '作品集與學術履歷' } as L10n,
   description: {
-    en: 'Personal website of Yu-Hua, Wu — graduate student working on EDA (thermal, warpage and PINN), circuit design and design of experiments.',
-    'zh-tw': '吳昱樺（Yu-Hua, Wu）的個人網站：EDA（熱、翹曲與 PINN）、電路設計與實驗設計。',
+    en: 'Personal website of Yu-Hua, Wu — graduate student working on EDA, circuit design and design of experiments.',
+    'zh-tw': '吳昱樺（Yu-Hua, Wu）的個人網站：EDA、電路設計與實驗設計。',
   } as L10n,
   /** Social sharing image, relative to /public. */
   ogImage: 'images/og-cover.png',

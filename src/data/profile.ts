@@ -6,9 +6,7 @@ import type { L10n } from '../i18n/locales';
  * The placeholder headline below is NOT a verified credential — edit it.
  */
 const real = {
-  /** English display name. */
   nameEn: 'Yu-Hua, Wu',
-  /** Optional Chinese name, e.g. '王小明'. */
   nameZh: '吳昱樺',
   headline: {
     en: 'Graduate Student | EDA (Thermal, Warpage & PINN) · Circuit Design · Design of Experiments',
